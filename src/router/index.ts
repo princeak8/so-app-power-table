@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Home from '../views/Home.vue';
+import SplitView from '../views/SplitView.vue';
 import Settings from '../views/Settings.vue';
 import Reports from "@/views/Reports.vue";
 
@@ -10,6 +11,11 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: Home
+    },
+    {
+      path: '/split',
+      name: 'split',
+      component: SplitView
     },
     {
       path: '/settings',
