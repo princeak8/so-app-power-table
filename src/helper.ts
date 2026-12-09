@@ -212,6 +212,24 @@ export const stationStore = (id: any) => {
     return AllStores[id as keyof typeof AllStores];
 }
 
+export const normalizeStationPayload = (data: any): stationType => {
+    const rawItems = Array.isArray(data?.sections)
+        ? data.sections
+        : Array.isArray(data?.units)
+          ? data.units
+          : Array.isArray(data?.lines)
+            ? data.lines
+            : [];
+
+    const sections: sectionType[] = rawItems.map((item: any) => ({
+        id: item.id,
+        data: item.data || item.pd || item.td || item.gd || {},
+    }));
+
+    const t = data?.t ?? data?.time ?? '';
+    return { ...data, t, sections };
+};
+
 export const formatStreamedData = (rawData: rawStationType): stationType | null => {
     let formattedSectionData = formatSections(rawData);
 
@@ -225,16 +243,17 @@ export const formatStreamedData = (rawData: rawStationType): stationType | null 
 
 //convert units and lines to sections
 export const formatSections = (rawStationData: rawStationType): processingStationType | null => {
+  const t = rawStationData.t ?? rawStationData.time ?? '';
   let sectionData:rawSectionType[];
   if(rawStationData.units) {
      sectionData = [...rawStationData.units];
     //  delete rawStationData.units;
-     return {...rawStationData, sections: sectionData};
+     return {...rawStationData, t, sections: sectionData};
   }
   if(rawStationData.lines) {
     sectionData = [...rawStationData.lines];
     //  delete rawStationData.lines;
-    return {...rawStationData, sections: sectionData};
+    return {...rawStationData, t, sections: sectionData};
   }
   return null;
 }

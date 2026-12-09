@@ -36,7 +36,8 @@ export interface rawSectionType {
 
 export interface rawStationType {
     id: string;
-    t: string;
+    t?: string;
+    time?: string;
     units?: rawSectionType[];
     lines?: rawSectionType[];
 }

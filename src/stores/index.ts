@@ -6,6 +6,7 @@ import { afamVStore } from "@/stores/afamVStore";
 import { afamVIStore } from "./afamVIStore";
 import { alaojiStore } from "./alaojiStore";
 import { azuraStore } from "./azuraStore";
+import { cnlStore } from "./cnlStore";
 import { dadinkowaStore } from "./dadinkowaStore";
 import { delta2Store } from "./delta2Store";
 import { delta3Store } from "./delta3Store";
@@ -14,10 +15,12 @@ import { egbinStore } from "./egbinStore";
 import { gereguStore } from "./gereguStore";
 import { gereguNippStore } from "./gereguNippStore";
 import { gbarainStore } from "./gbarainStore";
+import { ibomStore } from "./ibomStore";
 import { ihovborStore } from "./ihovborStore";
 import { jebbaStore } from "./jebbaStore";
 import { kainjiStore } from "./kainjiStore";
 import { kashimbilaStore } from "./kashimbilaStore";
+import { meppStore } from "./meppStore";
 import { odukpaniStore } from "./odukpaniStore";
 import { sapeleNippStore } from "./sapeleNippStore";
 import { sapeleSteamStore } from './sapeleSteamStore';
@@ -36,6 +39,9 @@ import { zungeruStore } from "./zungeruStore";
 
 import { useEketStore } from "./useEketStore";
 import { useEkimStore } from "./useEkimStore";
+import { useGeometricPlant1Store } from "./useGeometricPlant1Store";
+import { useGeometricPlant2Store } from "./useGeometricPlant2Store";
+import { useGeometricPlant3Store } from "./useGeometricPlant3Store";
 import { useOmotosho1Store } from "./useOmotosho1Store";
 import { useOmotosho2Store } from "./useOmotosho2Store";
 import { useOlorunsogo1Store } from "./useOlorunsogo1Store";
@@ -49,6 +55,7 @@ const stores = () =>  {
         [stationId.AfamVI] : afamVIStore(),
         [stationId.Alaoji] : alaojiStore(),
         [stationId.Azura] : azuraStore(),
+        [stationId.Cnl] : cnlStore(),
         [stationId.Dadinkowa] : dadinkowaStore(),
         [stationId.Delta2] : delta2Store(),
         [stationId.Delta3] : delta3Store(),
@@ -57,10 +64,12 @@ const stores = () =>  {
         [stationId.GereguNipp] : gereguNippStore(),
         [stationId.Geregu] : gereguStore(),
         [stationId.Gbarain] : gbarainStore(),
+        [stationId.Ibom] : ibomStore(),
         [stationId.Ihovbor] : ihovborStore(),
         [stationId.Jebba] : jebbaStore(),
         [stationId.Kainji] : kainjiStore(),
         [stationId.Kashimbila] : kashimbilaStore(),
+        [stationId.Mepp] : meppStore(),
         [stationId.Odukpani] : odukpaniStore(),
         [stationId.Okpai] : okpaiStore(),
         [stationId.OlorunsogoGas] : olorunsogoStore(),
@@ -80,6 +89,9 @@ const stores = () =>  {
 
         [stationId.Eket] : useEketStore(),
         [stationId.Ekim] : useEkimStore(),
+        [stationId.GeometricPlant1] : useGeometricPlant1Store(),
+        [stationId.GeometricPlant2] : useGeometricPlant2Store(),
+        [stationId.GeometricPlant3] : useGeometricPlant3Store(),
         [stationId.Omotosho1] : useOmotosho1Store(),
         [stationId.Omotosho2] : useOmotosho2Store(),
         [stationId.Olorunsogo1] : useOlorunsogo1Store(),

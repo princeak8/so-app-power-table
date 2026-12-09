@@ -4,11 +4,13 @@ import { afamVStore } from './stores/afamVStore';
 import { afamVIStore } from './stores/afamVIStore';
 import { alaojiStore } from './stores/alaojiStore';
 import { azuraStore } from './stores/azuraStore';
+import { cnlStore } from './stores/cnlStore';
 import { dadinkowaStore } from './stores/dadinkowaStore';
 import { delta2Store } from './stores/delta2Store';
 import { delta3Store } from './stores/delta3Store';
 import { delta4Store } from './stores/delta4Store';
 import { egbinStore } from './stores/egbinStore';
+import { geometricStore } from './stores/geometricStore';
 import { gereguStore } from './stores/gereguStore';
 import { gereguNippStore } from './stores/gereguNippStore';
 import { gbarainStore } from './stores/gbarainStore';
@@ -17,6 +19,7 @@ import { ihovborStore } from './stores/ihovborStore';
 import { jebbaStore } from './stores/jebbaStore';
 import { kainjiStore } from './stores/kainjiStore';
 import { kashimbilaStore } from './stores/kashimbilaStore';
+import { meppStore } from './stores/meppStore';
 import { odukpaniStore } from './stores/odukpaniStore';
 import { okpaiStore } from './stores/okpaiStore';
 import { olorunsogoStore } from './stores/olorunsogoStore';
@@ -40,19 +43,22 @@ const stations = [
     { name: "AFAM VI", store: afamVIStore, showDetails: true },
     { name: "ALAOJI", store: alaojiStore, showDetails: false },
     { name: "AZURA", store: azuraStore, showDetails: false },
+    { name: "CNL", store: cnlStore, showDetails: true },
     { name: "DADINKOWA", store: dadinkowaStore, showDetails: true },
     { name: "DELTA 2", store: delta2Store, showDetails: true },
     { name: "DELTA 3", store: delta3Store, showDetails: true },
     { name: "DELTA 4", store: delta4Store, showDetails: true },
     { name: "EGBIN", store: egbinStore, showDetails: true },
+    { name: "GEOMETRIC", store: geometricStore, showDetails: true },
     { name: "GEREGU", store: gereguStore, showDetails: false },
     { name: "GEREGU NIPP", store: gereguNippStore, showDetails: false },
     { name: "GBARAIN", store: gbarainStore, showDetails: false },
-    { name: "IBOM", store: ibomStore, showDetails: false },
+    { name: "IBOM POWER", store: ibomStore, showDetails: true },
     { name: "IHOVBOR", store: ihovborStore, showDetails: false },
     { name: "JEBBA", store: jebbaStore, showDetails: true },
     { name: "KAINJI", store: kainjiStore, showDetails: true },
     { name: "KASHIMBILA", store: kashimbilaStore, showDetails: true },
+    { name: "MEPP", store: meppStore, showDetails: true },
     { name: "Odukpani", store: odukpaniStore, showDetails: false },
     { name: "Okpai", store: okpaiStore, showDetails: true },
     { name: "OLORUNSOGO", store: olorunsogoStore, showDetails: true },
@@ -62,7 +68,7 @@ const stations = [
     { name: "OMOTOSHO NIPP", store: omotoshoNippStore, showDetails: false },
     { name: "PARAS ENERGY", store: parasEnergyStore, showDetails: true },
     { name: "RIVERS IPP", store: riversIppStore, showDetails: false },
-    { name: "SAPELE NIPP", store: sapeleNippStore, showDetails: false },
+    { name: "SAPELE NIPP", store: sapeleNippStore, showDetails: true },
     { name: "SAPELE STEAM", store: sapeleSteamStore, showDetails: true },
     { name: "SHIRORO", store: shiroroStore, showDetails: true },
     { name: "TAOPEX", store: taopexStore, showDetails: false },
